@@ -1,0 +1,4 @@
+Добавить 
+    import Gta5devMenu from '@/views/player/gta5devmenu/index.svelte'
+Найти строчку "const Views = {" и после неё Добавить
+    Gta5devMenu,

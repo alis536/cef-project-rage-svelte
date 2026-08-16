@@ -1,0 +1,14 @@
+Добавить 
+    import Ipad from './ipad/index.svelte';
+
+
+
+
+    let isHudNewipad = false;
+    window.hudStore.isHudNewipad = (value) => isHudNewipad = value;
+
+и после </script>
+
+    {#if isHudNewipad}
+        <Ipad/>
+    {/if}

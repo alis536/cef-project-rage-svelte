@@ -1,0 +1,7 @@
+Заменить все файлы на те что находяться в архиве
+
+Открыть файл App.svelte по пути /src/App.svelte
+    Найти строчку | //Popups | и после неё Добавить
+        import Animgta5dev from '@/popups/Animgta5dev/index.svelte';
+            Найти строчку | const Popus = { | и внутри этой функции добавить
+                Animgta5dev,

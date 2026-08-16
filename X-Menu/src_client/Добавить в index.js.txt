@@ -1,0 +1,14 @@
+Добавить эту строчку require('./animgta5dev/index.js');
+
+а так же Добавить в /player/bind.js (
+    {
+        title: "animgta5dev",
+        keyCode: 0,
+        keyCodeDefault: 0,
+        function: "animgta5dev",
+        type: binderType.onFoot,
+        group: binderGroup.user,
+        binding: "fingerpointing",
+        menu: menuType.all //+
+    },
+)

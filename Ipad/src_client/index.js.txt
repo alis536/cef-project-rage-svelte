@@ -1,0 +1,13 @@
+добавить 
+require('./ipad/index.js');
+
+зайти в /player/bind.js и добавить там 
+    {
+        title: "Планшет",
+        keyCode: global.Keys.VK_K,
+        keyCodeDefault: global.Keys.VK_K,
+        function: "openPlayerMenu1",
+        type: binderType.all,
+        group: binderGroup.user,
+        menu: menuType.all//+
+    },

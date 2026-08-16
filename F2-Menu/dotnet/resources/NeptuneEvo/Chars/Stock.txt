@@ -1,0 +1,28 @@
+Находим функцию public static void Perform(ExtPlayer player, int index) и заменем её на эту 
+
+
+
+        [RemoteEvent("server.gta5devmenustock")]
+        public static void Perform(ExtPlayer player, int index)
+        {
+            try
+            {
+                var characterData = player.GetCharacterData();
+                if (characterData == null) return;
+                if (index == 0)
+                {
+                    if (!FunctionsAccess.IsWorking("warehouseopen"))
+                    {
+                        Notify.Send(player, NotifyType.Error, NotifyPosition.BottomCenter, LangFunc.GetText(LangType.Ru, DataName.FunctionOffByAdmins), 3000);
+                        return;
+                    }
+
+                    Repository.LoadOtherItemsData(player, "warehouse", characterData.UUID.ToString(), 10);
+                }
+                else Jobs.WorkManager.JobJoin(player, 2);
+            }
+            catch (Exception e)
+            {
+                Log.Write($"OnWarehouse Exception: {e.ToString()}");
+            }
+        }

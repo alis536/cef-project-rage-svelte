@@ -1,0 +1,125 @@
+.magicgmenu {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 115.0741vh;
+    height: 21.9444vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.3889vh;
+}
+
+.magicgmenu .gmenuclosed {
+    position: absolute;
+    top: 50%;
+    transform: translate(0vh, -50%);
+    height: 4.8148vh;
+    width: 4.8148vh;
+    background: #1E2124;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.magicgmenu .gmenuhead {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2.037vh;
+}
+
+.magicgmenu .gmenucenter {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13.3333vh;
+}
+
+.magicgmenu .gmenubottom {
+    width: 115.0741vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2.037vh;
+}
+
+.magicgmenu p {
+    margin-top: 0vh;
+    margin-bottom: 0vh;
+}
+
+.magicgmenu .gmenuclosed:hover {
+    background: #383A3B;
+}
+
+.magicgmenu .gmenuclosed svg {
+    width: 2.2222vh;
+    height: 2.2222vh;
+}
+
+.magicgmenu .blockhead {
+    width: 50.8333vh;
+    height: 4.4444vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.magicgmenu .gmenuhead .blockhead {
+    width: 56.4815vh;
+}
+
+.magicgmenu .gmenubottom .blockhead {
+    width: 56.4815vh;
+}
+
+.magicgmenu .blockhead .gmenublock {
+    height: 4.4444vh;
+    border-radius: 2.2222vh;
+    background: #1E2124;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 0vh 4.6296vh;
+}
+
+.magicgmenu .blockhead .gmenublock p {
+    color: rgb(255, 255, 255);
+    font-family: Proxima Nova;
+    font-size: 1.9444vh;
+    font-weight: 400;
+    line-height: 2.4074vh;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.magicgmenu .blockhead:nth-child(1) {
+    justify-content: flex-end;
+}
+
+.magicgmenu .blockhead:nth-child(2) {
+    justify-content: flex-start;
+}
+
+.magicgmenu .blockhead .gmenublock:hover {
+    background: #DF005B;
+}
+
+.magicgmenu .blockhead .gmenublock img {
+    width: 1.437vh;
+    height: 1.437vh;
+    margin-right: 0.6481vh;
+}

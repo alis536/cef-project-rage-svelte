@@ -1,0 +1,2 @@
+Находим строчку Tuple<string, int> returnData = ClientEventLoadWarehouseItemsData(locationName, MaxSlots);
+и под ней меняем строчку вот на эту Trigger.ClientEvent(player, "client.inventory.InitOtherDataStock", OtherId, Id, returnData.Item1, returnData.Item2, selectItemId, IsArmyCar, isMyTent);

@@ -1,0 +1,16 @@
+Заменить все файлы на те что находяться в архиве
+
+Открыть файл bind.js по пути /player/bind.js
+    Найти строчку | global.userBinder = [ | и внутри этой функции в конце списка добавить
+        {
+            title: "GTA5DEVMENU",
+            keyCode: global.Keys.VK_F3,
+            keyCodeDefault: global.Keys.VK_F3,
+            function: "GTA5DEVMENU",
+            type: binderType.all,
+            group: binderGroup.user,
+            menu: menuType.all//+
+        },
+
+Открыть файл index.js расположенный в самому начале
+    Добавить в любое место строчку | require('./gta5devmenu/index.js'); |

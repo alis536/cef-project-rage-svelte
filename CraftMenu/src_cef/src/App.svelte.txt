@@ -1,0 +1,4 @@
+Добавить 
+    import HouseCraft from '@/views/house/craft/index.svelte';
+Найти строчку "const Views = {" и после неё Добавить
+    HouseCraft,
